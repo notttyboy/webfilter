@@ -188,6 +188,10 @@ nungfreefhd.com
 *.9nung.org
 m2f4k.com
 *.m2f4k.com
+007hdmovie.com
+*.007hdmovie.com
+037hddmovie.net
+*.037hddmovie.net
 movie-suck.net
 *.movie-suck.net
 24-hdx.net
