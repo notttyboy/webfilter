@@ -192,6 +192,16 @@ m2f4k.com
 *.007hdmovie.com
 037hddmovie.net
 *.037hddmovie.net
+idnstart.com
+*.idnstart.com
+24-hdr.com
+*.24-hdr.com
+allinhd.co
+*.allinhd.co
+foch83hd.com
+*.foch83hd.com
+bokoaz.com
+*.bokoaz.com
 movie-suck.net
 *.movie-suck.net
 24-hdx.net
