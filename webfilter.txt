@@ -202,6 +202,16 @@ foch83hd.com
 *.foch83hd.com
 bokoaz.com
 *.bokoaz.com
+9-nung.com
+*.9-nung.com
+1112hdw.com
+*.1112hdw.com
+movie5free.com
+*.movie5free.com
+movie2u.app
+*.movie2u.app
+nung.tv
+*.nung.tv
 movie-suck.net
 *.movie-suck.net
 24-hdx.net
